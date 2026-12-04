@@ -1,0 +1,29 @@
+sep=,
+time,model_id,model_name,port_name,data
+0,1,textInput,,10
+0,2,blinky,,, Status: 0, sigma: inf
+10,1,textInput,out,0
+10,1,textInput,,10
+10,2,blinky,,, Status: 0, sigma: 2
+12,2,blinky,out,1
+12,2,blinky,,, Status: 1, sigma: inf
+20,1,textInput,out,0
+20,1,textInput,,10
+20,2,blinky,,, Status: 1, sigma: inf
+30,1,textInput,out,0
+30,1,textInput,,10
+30,2,blinky,,, Status: 1, sigma: inf
+40,1,textInput,out,0
+40,1,textInput,,10
+40,2,blinky,,, Status: 1, sigma: inf
+50,1,textInput,out,0
+50,1,textInput,,10
+50,2,blinky,,, Status: 1, sigma: inf
+60,1,textInput,out,0
+60,1,textInput,,10
+60,2,blinky,,, Status: 1, sigma: inf
+70,1,textInput,out,0
+70,1,textInput,,inf
+70,2,blinky,,, Status: 1, sigma: inf
+70,1,textInput,,inf
+70,2,blinky,,, Status: 1, sigma: inf
